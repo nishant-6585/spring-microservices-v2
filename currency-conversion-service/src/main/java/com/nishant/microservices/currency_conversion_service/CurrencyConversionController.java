@@ -7,7 +7,7 @@
     import java.math.BigDecimal;
 
     @RestController
-    public class CurrenctConversionrControiller {
+    public class CurrencyConversionController {
 
         @GetMapping("/currency-conversion/from/{from}/to/{to}/quantity/{quantity}")
        public CurrencyConversion calculateCurrencyConversion(
