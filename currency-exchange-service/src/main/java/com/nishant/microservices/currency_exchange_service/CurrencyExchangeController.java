@@ -19,7 +19,7 @@ public class CurrencyExchangeController {
             @PathVariable String to
     ) {
 
-        String port = environment.getProperty("local.server.port");
+        String port = environment.getProperty("server.port");
         //currencyExchange.setEnvironment(port);
         return new CurrencyExchange(1000L, from, to, 65, port);
     }
