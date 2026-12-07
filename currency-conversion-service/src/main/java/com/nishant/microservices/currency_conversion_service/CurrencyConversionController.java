@@ -22,7 +22,7 @@ public class CurrencyConversionController {
             @PathVariable String to,
             @PathVariable BigDecimal quantity
     ) {
-        CurrencyConversion currencyConversion = new CurrencyConversion(1001L, from, to, quantity, BigDecimal.ONE, BigDecimal.ONE, "");
+        //CurrencyConversion currencyConversion = new CurrencyConversion(1001L, from, to, quantity, BigDecimal.ONE, BigDecimal.ONE, "");
 
         HashMap<String, String> uriVariables = new HashMap<>();
         uriVariables.put("from", from);
@@ -34,14 +34,14 @@ public class CurrencyConversionController {
                 CurrencyConversion.class, uriVariables
                 );
 
-        CurrencyConversion currencyConversionResponse = responseEntity.getBody();
+        CurrencyConversion currencyConversion = responseEntity.getBody();
 
         return new CurrencyConversion(
                 currencyConversion.getId(),
                 from, to, quantity,
                 currencyConversion.getConversionMultiple(),
                 currencyConversion.getTotalCalculatedAmount(),
-                currencyConversion.getEnvironment() + " " + "rest template");
+                currencyConversion .getEnvironment() + " " + "rest client");
     }
 
 
@@ -58,6 +58,6 @@ public class CurrencyConversionController {
                 from, to, quantity,
                 currencyConversion.getConversionMultiple(),
                 currencyConversion.getTotalCalculatedAmount(),
-                currencyConversion.getEnvironment() + " " + "rest template");
+                currencyConversion.getEnvironment() + " " + "feign");
     }
 }
