@@ -7,6 +7,8 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RestController;
 
+import java.math.BigDecimal;
+
 @RestController
 public class CurrencyExchangeController {
 
@@ -19,8 +21,12 @@ public class CurrencyExchangeController {
             @PathVariable String to
     ) {
 
-        String port = environment.getProperty("server.port");
-        //currencyExchange.setEnvironment(port);
-        return new CurrencyExchange(1000L, from, to, 65, port);
+
+        String port = environment.getProperty("local.server.port");
+        CurrencyExchange currencyExchange = new CurrencyExchange(1000L, from, to,
+                BigDecimal.valueOf(50), port);
+        currencyExchange.setEnvironment(port);
+        return currencyExchange;
+
     }
 }

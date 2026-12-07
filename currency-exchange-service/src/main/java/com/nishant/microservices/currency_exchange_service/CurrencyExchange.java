@@ -1,17 +1,19 @@
 package com.nishant.microservices.currency_exchange_service;
 
+import java.math.BigDecimal;
+
 public class CurrencyExchange {
 
     private Long id;
     private String from;
     private String to;
-    private int conversionMultiple;
+    private BigDecimal conversionMultiple;
     private String environment;
 
     public CurrencyExchange() {
     }
 
-    public CurrencyExchange(Long id, String from, String to, int conversionMultiple, String environment) {
+    public CurrencyExchange(Long id, String from, String to, BigDecimal conversionMultiple, String environment) {
         this.id = id;
         this.from = from;
         this.to = to;
@@ -43,11 +45,11 @@ public class CurrencyExchange {
         this.to = to;
     }
 
-    public int getConversionMultiple() {
+    public BigDecimal getConversionMultiple() {
         return conversionMultiple;
     }
 
-    public void setConversionMultiple(int conversionMultiple) {
+    public void setConversionMultiple(BigDecimal conversionMultiple) {
         this.conversionMultiple = conversionMultiple;
     }
 
