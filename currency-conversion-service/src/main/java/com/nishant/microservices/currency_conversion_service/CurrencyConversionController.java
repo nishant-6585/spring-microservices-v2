@@ -51,16 +51,13 @@ public class CurrencyConversionController {
             @PathVariable String to,
             @PathVariable BigDecimal quantity
     ) {
-        CurrencyConversion currencyConversion = new CurrencyConversion(1001L, from, to, quantity, BigDecimal.ONE, BigDecimal.ONE, "");
-
-
-        CurrencyConversion currencyConversionResponse = proxy.retrieveExchangeValue(from, to);
+        CurrencyConversion currencyConversion = proxy.retrieveExchangeValue(from, to);
 
         return new CurrencyConversion(
                 currencyConversion.getId(),
                 from, to, quantity,
-                currencyConversionResponse.getConversionMultiple(),
+                currencyConversion.getConversionMultiple(),
                 currencyConversion.getTotalCalculatedAmount(),
-                currencyConversionResponse.getEnvironment() + " " + "rest template");
+                currencyConversion.getEnvironment() + " " + "rest template");
     }
 }

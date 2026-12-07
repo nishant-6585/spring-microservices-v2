@@ -33,51 +33,51 @@ public class CurrencyConversion {
         this.id = id;
     }
 
-public String getFrom() {
+    public String getFrom() {
         return from;
     }
 
-public void setFrom(String from) {
+    public void setFrom(String from) {
         this.from = from;
     }
 
-public String getTo() {
+    public String getTo() {
         return to;
     }
 
-public void setTo(String to) {
+    public void setTo(String to) {
         this.to = to;
     }
 
-public BigDecimal getQuantity() {
+    public BigDecimal getQuantity() {
         return quantity;
     }
 
-public void setQuantity(BigDecimal quantity) {
+    public void setQuantity(BigDecimal quantity) {
         this.quantity = quantity;
     }
 
-public BigDecimal getConversionMultiple() {
+    public BigDecimal getConversionMultiple() {
         return conversionMultiple;
     }
 
-public void setConversionMultiple(BigDecimal conversionMultiple) {
+    public void setConversionMultiple(BigDecimal conversionMultiple) {
         this.conversionMultiple = conversionMultiple;
     }
 
-public BigDecimal getTotalCalculatedAmount() {
+    public BigDecimal getTotalCalculatedAmount() {
         return totalCalculatedAmount;
     }
 
-public void setTotalCalculatedAmount(BigDecimal totalCalculatedAmount) {
+    public void setTotalCalculatedAmount(BigDecimal totalCalculatedAmount) {
         this.totalCalculatedAmount = totalCalculatedAmount;
     }
 
-public String getEnvironment() {
+    public String getEnvironment() {
         return environment;
     }
 
-public void setEnvironment(String environment) {
+    public void setEnvironment(String environment) {
         this.environment = environment;
     }
 }
