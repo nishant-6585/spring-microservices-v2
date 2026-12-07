@@ -22,6 +22,7 @@ public class CurrencyConversion {
         this.quantity = quantity;
         this.conversionMultiple = conversionMultiple;
         this.totalCalculatedAmount = totalCalculatedAmount;
+        this.environment = environment;
     }
 
     public Long getId() {

@@ -6,15 +6,17 @@ public class CurrencyExchange {
     private String from;
     private String to;
     private int conversionMultiple;
+    private String environment;
 
     public CurrencyExchange() {
     }
 
-    public CurrencyExchange(Long id, String from, String to, int conversionMultiple) {
+    public CurrencyExchange(Long id, String from, String to, int conversionMultiple, String environment) {
         this.id = id;
         this.from = from;
         this.to = to;
         this.conversionMultiple = conversionMultiple;
+        this.environment = environment;
     }
 
     public Long getId() {
@@ -47,5 +49,13 @@ public class CurrencyExchange {
 
     public void setConversionMultiple(int conversionMultiple) {
         this.conversionMultiple = conversionMultiple;
+    }
+
+    public String getEnvironment() {
+        return environment;
+    }
+
+    public void setEnvironment(String environment) {
+        this.environment = environment;
     }
 }
