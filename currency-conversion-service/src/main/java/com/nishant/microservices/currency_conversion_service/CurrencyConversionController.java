@@ -37,11 +37,11 @@ public class CurrencyConversionController {
         CurrencyConversion currencyConversionResponse = responseEntity.getBody();
 
         return new CurrencyConversion(
-                currencyConversionResponse.getId(),
+                currencyConversion.getId(),
                 from, to, quantity,
-                currencyConversionResponse.getConversionMultiple(),
-                currencyConversionResponse.getTotalCalculatedAmount(),
-                currencyConversionResponse.getEnvironment() + " " + "rest template");
+                currencyConversion.getConversionMultiple(),
+                currencyConversion.getTotalCalculatedAmount(),
+                currencyConversion.getEnvironment() + " " + "rest template");
     }
 
 
