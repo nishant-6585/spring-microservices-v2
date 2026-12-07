@@ -40,7 +40,7 @@ public class CurrencyConversionController {
                 currencyConversion.getId(),
                 from, to, quantity,
                 currencyConversion.getConversionMultiple(),
-                currencyConversion.getTotalCalculatedAmount(),
+                quantity.multiply(currencyConversion.getConversionMultiple()),
                 currencyConversion .getEnvironment() + " " + "rest client");
     }
 
