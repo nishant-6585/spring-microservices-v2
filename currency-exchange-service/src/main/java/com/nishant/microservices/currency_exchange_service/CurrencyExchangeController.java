@@ -21,7 +21,6 @@ public class CurrencyExchangeController {
             @PathVariable String to
     ) {
 
-
         String port = environment.getProperty("local.server.port");
         CurrencyExchange currencyExchange = new CurrencyExchange(1000L, from, to,
                 BigDecimal.valueOf(50), port);
