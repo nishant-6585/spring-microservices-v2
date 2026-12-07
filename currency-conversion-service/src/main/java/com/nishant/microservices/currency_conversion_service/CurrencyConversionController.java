@@ -22,8 +22,6 @@ public class CurrencyConversionController {
             @PathVariable String to,
             @PathVariable BigDecimal quantity
     ) {
-        //CurrencyConversion currencyConversion = new CurrencyConversion(1001L, from, to, quantity, BigDecimal.ONE, BigDecimal.ONE, "");
-
         HashMap<String, String> uriVariables = new HashMap<>();
         uriVariables.put("from", from);
         uriVariables.put("to", to);
@@ -57,7 +55,7 @@ public class CurrencyConversionController {
                 currencyConversion.getId(),
                 from, to, quantity,
                 currencyConversion.getConversionMultiple(),
-                currencyConversion.getTotalCalculatedAmount(),
+                quantity.multiply(currencyConversion.getConversionMultiple()),
                 currencyConversion.getEnvironment() + " " + "feign");
     }
 }
